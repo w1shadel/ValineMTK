@@ -9,7 +9,7 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 public class ValineManaita
 {
     // Define mod id in a common place for everything to reference
-    public static final String MODID = "id";
+    public static final String MODID = "valine_manaita";
     public ValineManaita(FMLJavaModLoadingContext context)
     {
         IEventBus modEventBus = context.getModEventBus();
