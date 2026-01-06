@@ -1,27 +1,31 @@
-# Licensing & Affiliation Information
+# Licensing, Credits, and Disclaimers
 
 Copyright (c) 2026 w1shadel
 
-## 1. Project Independence & Affiliation
-This project is an independent work created and developed solely by **w1shadel** as an individual.
-- It is **not** affiliated with, sponsored by, or endorsed by any company, organization, or commercial entity.
-- This is a fan-made add-on. There is no official partnership between w1shadel and the developers of the base mod or any other third-party companies.
+## 1. Unofficial Fan Work & Non-Affiliation Disclaimer
+This software is an **unofficial fan work (secondary creation)** developed independently by **w1shadel**.
 
-## 2. Main License (All Rights Reserved)
-Except where otherwise noted, all contents of this repository, including but not limited to source code and original assets created by w1shadel, are **All Rights Reserved**.
-- You may not redistribute, modify, or host this software on any platform without explicit written permission from w1shadel.
-- Unauthorized commercial use is strictly prohibited.
+- **No Affiliation**: This project is **NOT** affiliated with, endorsed by, or sponsored by **Valine3g**, the developers of the base mod (parent mod), or any associated companies/organizations.
+- **Independence**: All development is conducted solely by w1shadel as an individual hobbyist project.
+- **Respect for Original Works**: This project is intended as an add-on to enhance the gameplay experience and implies no ownership over the original concepts, mechanics, or trademarks of the base mod.
 
-## 3. Third-Party Assets (CC BY 4.0)
-The following specific assets included in this repository are created by **Valine3g** and are licensed under the **Creative Commons Attribution 4.0 International License**:
+## 2. Source Code License (All Rights Reserved)
+Except for the assets explicitly listed in Section 3, all contents of this repository (including but not limited to source code, scripts, configuration files, and original designs created by w1shadel) are licensed under **All Rights Reserved**.
 
-- **Applicable Assets**: All images in /assets/textures/external/
-- **Author**: Valine3g
+- **Restrictions**: You are **NOT** permitted to redistribute, modify, repackage, or host this software (jar files or source code) on any public platform without explicit written permission from w1shadel.
+- **Base Mod Rights**: Rights regarding the source code and intellectual property of the base mod (parent mod) belong to their respective owners and are governed by their own licenses. This license applies only to the additional code written by w1shadel.
+
+## 3. Third-Party Assets License (CC BY 4.0)
+The specific image assets listed below are created by **Valine3g** and are used/distributed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+
+- **Subject Material**: All image files located in `assets/textures/item/` (and any other texture files derived from Valine3g's works).
+- **Original Author**: Valine3g
 - **License**: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
-These specific assets may be shared or adapted under the terms of the CC BY 4.0 license, provided that appropriate credit is given to Valine3g. Note that this permission does **not** extend to any other parts of this repository.
+**Terms for these assets:**
+You are free to **Share** (copy and redistribute) and **Adapt** (remix, transform, and build upon) these specific image assets for any purpose, even commercially, provided that you give **appropriate credit** to Valine3g and indicate if changes were made.
 
 ---
 
-## Disclaimer
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY.
+## 4. No Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

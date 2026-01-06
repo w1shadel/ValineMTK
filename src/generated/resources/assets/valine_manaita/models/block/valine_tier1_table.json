@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "valine_manaita:block/valine_tier1_table"
+  }
+}

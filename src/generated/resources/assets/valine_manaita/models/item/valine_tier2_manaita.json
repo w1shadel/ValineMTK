@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "valine_manaita:item/valine_tier2_manaita"
+  }
+}
