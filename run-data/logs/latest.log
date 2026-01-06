@@ -1,35 +1,35 @@
-[061月2026 12:34:32.454] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\stard_i5grhqf\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, valine_manaita, --all, --output, C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\src\generated\resources, --existing, C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\src\main\resources]
-[061月2026 12:34:32.470] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.14 by JetBrains s.r.o.; OS Windows 11 arch amd64 version 10.0
-[061月2026 12:34:32.555] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
-[061月2026 12:34:32.586] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/stard_i5grhqf/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
-[061月2026 12:34:32.817] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\stard_i5grhqf\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.0\f0c0b352173d0a378cbdcec9cfc4ba65899a721\javafmllanguage-1.20.1-47.4.0.jar is missing mods.toml file
-[061月2026 12:34:32.822] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\stard_i5grhqf\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.0\e862740d8c84d08dbfedea412bef88fe42e727c5\lowcodelanguage-1.20.1-47.4.0.jar is missing mods.toml file
-[061月2026 12:34:32.831] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\stard_i5grhqf\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.0\5719b3a297a33f877ed5dde4cb4bd75c859096af\mclanguage-1.20.1-47.4.0.jar is missing mods.toml file
-[061月2026 12:34:32.837] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\stard_i5grhqf\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.0\235975dafa4309945b59c56b53f31dc5b65a6051\fmlcore-1.20.1-47.4.0.jar is missing mods.toml file
-[061月2026 12:34:32.987] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
-[061月2026 12:34:34.223] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[061月2026 12:34:34.233] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\stard_i5grhqf\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, valine_manaita, --all, --output, C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\src\generated\resources, --existing, C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\src\main\resources]
-[061月2026 12:34:34.464] [main/INFO] [mixin/]: Remapping refMap getittogetherdrops.refmap.json using C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\build\createSrgToMcp\output.srg
-[061月2026 12:34:34.468] [main/INFO] [mixin/]: Remapping refMap jade.refmap.json using C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\build\createSrgToMcp\output.srg
-[061月2026 12:34:34.468] [main/INFO] [mixin/]: Remapping refMap manaitamtk.refmap.json using C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\build\createSrgToMcp\output.srg
-[061月2026 12:34:34.770] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [valine_manaita]
-[061月2026 12:34:38.014] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.0, for MC 1.20.1 with MCP 20230612.114412
-[061月2026 12:34:38.014] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.0 Initialized
-[061月2026 12:34:38.181] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
-[061月2026 12:34:38.185] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 2.437 ms
-[061月2026 12:34:38.429] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/stard_i5grhqf/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
-[061月2026 12:34:38.430] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/stard_i5grhqf/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
-[061月2026 12:34:38.598] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: valine_manaita
-[061月2026 12:34:38.706] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: valine_manaita finished after 105 ms
-[061月2026 12:34:38.706] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: valine_manaita
-[061月2026 12:34:38.711] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: valine_manaita finished after 5 ms
-[061月2026 12:34:38.711] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
-[061月2026 12:34:38.736] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 24 ms
-[061月2026 12:34:38.736] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
-[061月2026 12:34:38.756] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 20 ms
-[061月2026 12:34:38.757] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: en_us
-[061月2026 12:34:38.758] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: en_us finished after 1 ms
-[061月2026 12:34:38.758] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: ja_jp
-[061月2026 12:34:38.759] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: ja_jp finished after 1 ms
-[061月2026 12:34:38.759] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 160 ms
-[061月2026 12:34:38.778] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 79, old count: 57, new count: 80, removed stale: 0, written: 24
+[061月2026 12:40:52.508] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\stard_i5grhqf\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, valine_manaita, --all, --output, C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\src\generated\resources, --existing, C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\src\main\resources]
+[061月2026 12:40:52.510] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.14 by JetBrains s.r.o.; OS Windows 11 arch amd64 version 10.0
+[061月2026 12:40:52.584] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[061月2026 12:40:52.618] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/stard_i5grhqf/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[061月2026 12:40:52.855] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\stard_i5grhqf\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.0\f0c0b352173d0a378cbdcec9cfc4ba65899a721\javafmllanguage-1.20.1-47.4.0.jar is missing mods.toml file
+[061月2026 12:40:52.864] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\stard_i5grhqf\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.0\e862740d8c84d08dbfedea412bef88fe42e727c5\lowcodelanguage-1.20.1-47.4.0.jar is missing mods.toml file
+[061月2026 12:40:52.871] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\stard_i5grhqf\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.0\5719b3a297a33f877ed5dde4cb4bd75c859096af\mclanguage-1.20.1-47.4.0.jar is missing mods.toml file
+[061月2026 12:40:52.873] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\stard_i5grhqf\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.0\235975dafa4309945b59c56b53f31dc5b65a6051\fmlcore-1.20.1-47.4.0.jar is missing mods.toml file
+[061月2026 12:40:53.052] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[061月2026 12:40:54.298] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[061月2026 12:40:54.307] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\stard_i5grhqf\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, valine_manaita, --all, --output, C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\src\generated\resources, --existing, C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\src\main\resources]
+[061月2026 12:40:54.540] [main/INFO] [mixin/]: Remapping refMap getittogetherdrops.refmap.json using C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\build\createSrgToMcp\output.srg
+[061月2026 12:40:54.542] [main/INFO] [mixin/]: Remapping refMap jade.refmap.json using C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\build\createSrgToMcp\output.srg
+[061月2026 12:40:54.543] [main/INFO] [mixin/]: Remapping refMap manaitamtk.refmap.json using C:\Users\stard_i5grhqf\Documents\GitHub\ValineManaita\build\createSrgToMcp\output.srg
+[061月2026 12:40:54.836] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [valine_manaita]
+[061月2026 12:40:58.199] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.0, for MC 1.20.1 with MCP 20230612.114412
+[061月2026 12:40:58.199] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.0 Initialized
+[061月2026 12:40:58.395] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[061月2026 12:40:58.400] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 2.983 ms
+[061月2026 12:40:58.643] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/stard_i5grhqf/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[061月2026 12:40:58.643] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/stard_i5grhqf/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.0_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[061月2026 12:40:58.733] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: valine_manaita
+[061月2026 12:40:58.830] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: valine_manaita finished after 97 ms
+[061月2026 12:40:58.830] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: valine_manaita
+[061月2026 12:40:58.836] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: valine_manaita finished after 5 ms
+[061月2026 12:40:58.836] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[061月2026 12:40:58.860] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 24 ms
+[061月2026 12:40:58.860] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
+[061月2026 12:40:58.882] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 20 ms
+[061月2026 12:40:58.882] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: en_us
+[061月2026 12:40:58.883] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: en_us finished after 0 ms
+[061月2026 12:40:58.883] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: ja_jp
+[061月2026 12:40:58.883] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: ja_jp finished after 0 ms
+[061月2026 12:40:58.883] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 150 ms
+[061月2026 12:40:58.902] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 101, old count: 79, new count: 102, removed stale: 0, written: 24

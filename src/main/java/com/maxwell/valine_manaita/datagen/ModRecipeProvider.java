@@ -1,14 +1,13 @@
 package com.maxwell.valine_manaita.datagen;
 
+import com.maxwell.valine_manaita.init.ModBlocks;
 import com.maxwell.valine_manaita.init.ModItems;
 import net.minecraft.data.PackOutput;
-import net.minecraft.data.recipes.FinishedRecipe;
-import net.minecraft.data.recipes.RecipeCategory;
-import net.minecraft.data.recipes.RecipeProvider;
-import net.minecraft.data.recipes.ShapedRecipeBuilder;
+import net.minecraft.data.recipes.*;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Block;
 import net.minecraftforge.common.crafting.conditions.IConditionBuilder;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
@@ -37,12 +36,7 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 ModItems.VALINE_HYPER_TERA,
                 ModItems.VALINE_INFINITY
         );
-        // 2. 最初のティア (Tier 1) のレシピ
-        // ここだけは「下位ティア」がないので、手動で定義します。
-        // 例: 紫の染料8個 + ベースModのダイヤまな板1個
-        // 親Modのアイテムを取得 (IDは仮定です。実際のものに合わせてください)
-        Item baseManaita = ForgeRegistries.ITEMS.getValue(new ResourceLocation("manaitamtk", "manaita_diamond"));
-        // 見つからない場合(開発環境に親Modがない場合)のフォールバックとしてダイヤモンドを使用
+        Item baseManaita = ForgeRegistries.ITEMS.getValue(new ResourceLocation("manaitamtk", "zikokenziyoku"));
         if (baseManaita == null || baseManaita == Items.AIR) {
             baseManaita = Items.DIAMOND;
         }
@@ -54,10 +48,9 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .define('M', baseManaita)
                 .unlockedBy("has_base_manaita", has(baseManaita))
                 .save(consumer);
-        // 3. ループ処理で「9個固めるレシピ」を自動生成 (Tier 2 ～ Infinity)
         for (int i = 1; i < manaitaList.size(); i++) {
-            RegistryObject<Item> currentTier = manaitaList.get(i);     // 作るもの (上位)
-            RegistryObject<Item> previousTier = manaitaList.get(i - 1); // 素材 (下位)
+            RegistryObject<Item> currentTier = manaitaList.get(i);
+            RegistryObject<Item> previousTier = manaitaList.get(i - 1);
             ShapedRecipeBuilder.shaped(RecipeCategory.MISC, currentTier.get())
                     .pattern("###")
                     .pattern("###")
@@ -65,13 +58,35 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                     .define('#', previousTier.get())
                     .unlockedBy("has_previous_tier", has(previousTier.get()))
                     .save(consumer);
-            // もし「1個を分解して9個に戻す」レシピも欲しい場合は、以下をコメントアウト解除してください
-            /*
-            ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, previousTier.get(), 9)
-                    .requires(currentTier.get())
-                    .unlockedBy("has_current_tier", has(currentTier.get()))
-                    .save(consumer, new ResourceLocation(ValineManaita.MODID, previousTier.getId().getPath() + "_from_" + currentTier.getId().getPath()));
-            */
+        }
+        List<RegistryObject<Block>> tableList = List.of(
+                ModBlocks.TIER1_TABLE,
+                ModBlocks.TIER2_TABLE,
+                ModBlocks.TIER3_TABLE,
+                ModBlocks.GOD_TABLE,
+                ModBlocks.ULTRA_TABLE,
+                ModBlocks.HYPER_TABLE,
+                ModBlocks.GIGA_TABLE,
+                ModBlocks.TERA_TABLE,
+                ModBlocks.OMEGA_TABLE,
+                ModBlocks.HYPER_TERA_TABLE,
+                ModBlocks.INFINITY_TABLE
+        );
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.TIER1_TABLE.get())
+                .requires(ModItems.VALINE_TIER1.get())
+                .requires(Items.CRAFTING_TABLE)
+                .unlockedBy("has_tier1_manaita", has(ModItems.VALINE_TIER1.get()))
+                .save(consumer);
+        for (int i = 1; i < tableList.size(); i++) {
+            RegistryObject<Block> currentTable = tableList.get(i);
+            RegistryObject<Block> previousTable = tableList.get(i - 1);
+            ShapedRecipeBuilder.shaped(RecipeCategory.MISC, currentTable.get())
+                    .pattern("###")
+                    .pattern("###")
+                    .pattern("###")
+                    .define('#', previousTable.get())
+                    .unlockedBy("has_previous_table", has(previousTable.get()))
+                    .save(consumer);
         }
     }
 }

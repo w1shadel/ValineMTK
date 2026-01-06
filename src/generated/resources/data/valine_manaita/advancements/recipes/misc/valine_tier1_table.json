@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "valine_manaita:valine_tier1_table"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tier1_manaita": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "valine_manaita:valine_tier1_manaita"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_tier1_manaita",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "valine_manaita:valine_tier1_table"
+    ]
+  },
+  "sends_telemetry_event": false
+}
