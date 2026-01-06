@@ -20,11 +20,11 @@ public class ModLanguageProvider extends LanguageProvider {
             String blockName = tier.getName() + "_table";
             String prettyName = tier.name().replace("TIER_", "Tier ").replace("_", " ");
             if (locale.equals("en_us")) {
-                add("item." + ValineManaita.MODID + "." + itemName, "Valine Manaita (" + prettyName + ")");
-                add("block." + ValineManaita.MODID + "." + blockName, "Valine Table (" + prettyName + ")");
+                add("item." + ValineManaita.MODID + "." + itemName, "Valine^3g Manaita (" + prettyName + ")");
+                add("block." + ValineManaita.MODID + "." + blockName, "Valine^3g Table (" + prettyName + ")");
             } else if (locale.equals("ja_jp")) {
-                add("item." + ValineManaita.MODID + "." + itemName, "Valineのまな板 (" + prettyName + ")");
-                add("block." + ValineManaita.MODID + "." + blockName, "Valineの作業台 (" + prettyName + ")");
+                add("item." + ValineManaita.MODID + "." + itemName, "Valine^3gのまな板 (" + prettyName + ")");
+                add("block." + ValineManaita.MODID + "." + blockName, "Valine^3gの作業台 (" + prettyName + ")");
             }
         }
         add("creativetab.valine_tab", "ValineMTK");
