@@ -22,7 +22,6 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
 
     @Override
     protected void buildRecipes(Consumer<FinishedRecipe> consumer) {
-        // 1. ティアの順番通りにリスト化
         List<RegistryObject<Item>> manaitaList = List.of(
                 ModItems.VALINE_TIER1,
                 ModItems.VALINE_TIER2,
